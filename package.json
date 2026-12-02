@@ -8,21 +8,20 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/malihassansheikh/chattingappserver.git"
+    "url": "git+https://github.com/awababidwork102-cell/chattingappserver-1.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/malihassansheikh/chattingappserver/issues"
+    "url": "https://github.com/awababidwork102-cell/chattingappserver-1/issues"
   },
-  "homepage": "https://github.com/malihassansheikh/chattingappserver#readme",
+  "homepage": "https://github.com/awababidwork102-cell/chattingappserver-1#readme",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "mongoose": "^9.13.1",
-    "socket.io": "^4.8.4"
+    "mongoose": "^9.13.1"
   }
 }
