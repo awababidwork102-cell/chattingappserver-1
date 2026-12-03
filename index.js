@@ -23,6 +23,7 @@ io.on("connection", (socket) => {
         socket.leave(roomId);
     });
     socket.on("send",(packet) => {
+        console.log("message received", packet);
         io.to(packet.room).emit("message",packet);
     });
 });
